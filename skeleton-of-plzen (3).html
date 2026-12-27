@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Skeleton of Plzeň</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --parchment: #f4e8d0;
+  --oxblood: #8b2e2e;
+  --gold: #c9a227;
+  --ink: #3c2f2f;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--parchment);
+  color: var(--ink);
+  font-family: 'Libre Baskerville', serif;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+.charter {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fffaf0;
+  border: 4px double var(--oxblood);
+  padding: 2.5rem 2rem;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  animation: fadeIn 1s ease;
+}
+h1 {
+  font-family: 'Cinzel', serif;
+  color: var(--oxblood);
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+.subtitle {
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 2rem;
+  color: #5c4033;
+}
+.skeleton-container {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  margin: 2rem auto;
+  text-align: center;
+}
+.skeleton-svg {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.08));
+}
+.hotspot {
+  cursor: pointer;
+  fill: rgba(201, 162, 39, 0.2);
+  stroke: var(--gold);
+  stroke-width: 2.5;
+  transition: all 0.25s ease;
+}
+.hotspot:hover, .hotspot.active {
+  fill: rgba(139, 46, 46, 0.25);
+  stroke: var(--oxblood);
+  stroke-width: 3.2;
+}
+.panel {
+  display: none;
+  background: #fffaf0;
+  border: 2px solid var(--oxblood);
+  padding: 1.4rem 1.6rem;
+  margin-top: 1.8rem;
+  animation: fadeIn 0.5s ease;
+  border-radius: 2px;
+}
+.panel h2 {
+  font-family: 'Cinzel', serif;
+  color: var(--oxblood);
+  font-size: 1.35rem;
+  margin-bottom: 0.7rem;
+  letter-spacing: 0.5px;
+}
+.panel p {
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+<div class="charter">
+  <h1>The Skeleton of Plzeň</h1>
+  <p class="subtitle">Three parts that make me want to stand beside you as Vice-President</p>
+
+  <div class="skeleton-container">
+    <svg class="skeleton-svg" viewBox="0 0 220 420" xmlns="http://www.w3.org/2000/svg">
+      <!-- Skull -->
+      <ellipse cx="110" cy="42" rx="26" ry="30" fill="none" stroke="#5c4033" stroke-width="2.2"/>
+      <ellipse cx="100" cy="38" rx="4" ry="5" fill="none" stroke="#5c4033" stroke-width="1.2"/>
+      <ellipse cx="120" cy="38" rx="4" ry="5" fill="none" stroke="#5c4033" stroke-width="1.2"/>
+      <!-- Spine -->
+      <path d="M110 72 L110 230" stroke="#5c4033" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <!-- Ribcage -->
+      <path d="M110 95 Q70 110 65 145 Q70 175 110 185 Q150 175 155 145 Q150 110 110 95" fill="none" stroke="#5c4033" stroke-width="2" stroke-linejoin="round"/>
+      <!-- Arms -->
+      <path d="M65 115 Q40 140 35 185" stroke="#5c4033" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+      <path d="M155 115 Q180 140 185 185" stroke="#5c4033" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+      <!-- Hands -->
+      <circle cx="32" cy="195" r="6" fill="none" stroke="#5c4033" stroke-width="1.8"/>
+      <circle cx="188" cy="195" r="6" fill="none" stroke="#5c4033" stroke-width="1.8"/>
+      <!-- Pelvis -->
+      <path d="M85 230 Q110 245 135 230" stroke="#5c4033" stroke-width="2.5" fill="none"/>
+      <!-- Legs -->
+      <path d="M90 240 Q75 290 70 360" stroke="#5c4033" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+      <path d="M130 240 Q145 290 150 360" stroke="#5c4033" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+
+      <!-- Hotspots -->
+      <ellipse class="hotspot" data-part="heart" cx="110" cy="140" rx="48" ry="42"/>
+      <ellipse class="hotspot" data-part="arm" cx="42" cy="155" rx="28" ry="45"/>
+      <ellipse class="hotspot" data-part="legs" cx="78" cy="300" rx="28" ry="55"/>
+    </svg>
+  </div>
+
+  <div id="panel-heart" class="panel">
+    <h2>The Heart of Plzeň</h2>
+    <p>The way the vision deals with humanity made me want to envision a skeleton, just like you did. The focus on welfare and raising awareness towards issues as early as possible hit me particularly. In my new start with EYP I want welfare to be a priority, not only for chairs and delegates, but also with you. The fact that you mirror this in the vision made me all the more motivated. No standstill between friendship and anger.</p>
+  </div>
+
+  <div id="panel-arm" class="panel">
+    <h2>The Creativity of Plzeň</h2>
+    <p>EYP is a wild ride. At the first session everything is new. By the second you already know the concepts but still want to get them right. By the third you start looking for something that brings back that first feeling of novelty. Plzeň did that for me. The skeleton and the dynamic spheres, where committees interact and the Vice-President acts as the soul that sets them going, made me want to give my all. I have many ideas, and practising them in the environment you envisioned would be an honour.</p>
+  </div>
+
+  <div id="panel-legs" class="panel">
+    <h2>My Motivation for You</h2>
+    <p>By the end of it, just like Plzeň was the encounter for you to find a common goal, I want Plzeň to be the grounds where my new values are locked in stone. I want to leave the session having grown into the role: able to offer the blueprint without writing the manual, able to help a sphere find its commonalities without taking ownership from the chairs, and able to raise issues early while keeping the team cohesive. I want to continue my path on the platform knowing I owe this session, and the two of you, for making that growth possible.</p>
+  </div>
+</div>
+
+<script>
+const hotspots = document.querySelectorAll('.hotspot');
+const panels = {
+  heart: document.getElementById('panel-heart'),
+  arm: document.getElementById('panel-arm'),
+  legs: document.getElementById('panel-legs')
+};
+
+hotspots.forEach(spot => {
+  spot.addEventListener('click', () => {
+    hotspots.forEach(s => s.classList.remove('active'));
+    Object.values(panels).forEach(p => p.style.display = 'none');
+    spot.classList.add('active');
+    const part = spot.dataset.part;
+    panels[part].style.display = 'block';
+  });
+});
+</script>
+</body>
+</html>
